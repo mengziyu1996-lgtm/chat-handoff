@@ -1,0 +1,4 @@
+interface:
+  display_name: "跨工具对话交接"
+  short_description: "查找 Claude Code、Codex 和 Antigravity 的本地对话，保存或接续项目进度"
+  default_prompt: "用 $chat-handoff 列出 Claude Code 最近 10 条人工会话，按时间倒序概括主题，等我选择。"

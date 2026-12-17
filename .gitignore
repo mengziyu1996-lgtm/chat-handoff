@@ -1,0 +1,18 @@
+# Keep personal logs and handoffs out of this repository.
+.agents/
+.claude/
+.codex/
+.gemini/
+chat-handoffs/
+sessions/
+*.jsonl
+*.zst
+*.db
+*.sqlite*
+*.zip
+.env*
+node_modules/
+*.log
+*.md
+!README.md
+!chat-handoff/SKILL.md
